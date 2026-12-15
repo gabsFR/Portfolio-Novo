@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Federo&display=swap" rel="stylesheet">
+
+    <style>
+        .ajuste-scroll {
+            scroll-margin-top: 90px;
+        }
+
+        .img-carrosel {
+            height: 400px;
+            width: 100%;
+            object-fit: contain;
+        }
+
+        .major-mono-display-regular {
+            font-family: "Major Mono Display", monospace;
+            font-weight: 400;
+            font-style: normal;
+        }
+    </style>
+</head>
+
+<body class="major-mono-display-regular">
+
+    <nav class="navbar bg-dark navbar-light navbar-expand-lg sticky-top">
+
+        <div class="container">
+
+            <a class="navbar-brand fw-semibold" href=""><span class="text-light">Meu</span> <span
+                    style="color: #A370F7;">Portfolio-3000</span></a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"><span
+                    class="navbar-toggler-icon"></span></button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#stats">O que eu fiz</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#sobremim">Sobre mim</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#habilidades">Habilidades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#timeline">Trajetoria</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#interesses">Meus Interesses</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-dark" href="#projetos">Projetos</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- seção do seção do seção do hero   i -->
+
+    <section class="bg" style="background-color: #A370F7;">
+
+        <div class="container">
+
+            <div class="row pt-md-5 item-align">
+                <div class="col-lg-5 pb-5">
+                    <h1 class="display-3 fw-semibold">Bem vindo ao <span class="text-light">meu Portfolio</span> </h1>
+                    <p class="lead mt-4 fw-semibold">Sou estudante de Desenvolvimento de sistemas no IFPR, aqui estão
+                        meus projetos
+                        que criei ao longo do curso e mais algumas coisas</p>
+
+                    <div class="mt-5 d-flex gap-3 flex-wrap">
+                        <a class="btn btn-dark px-3" href="#projetos">Ver meus projetos</a>
+                        <a class="btn btn-dark px-3" href="#sobremim">Quem sou eu?</a>
+                    </div>
+
+                </div>
+
+                <div class="col-lg-7">
+                    <img class="img-fluid" src="assets/mr rpg.png" alt="Gabriel Fonseca Ramos">
+                </div>
+            </div>
+
+        </div>
+
+
+    </section>
+
+    <!-- sectition de stats -->
+
+    <section class="py-5 ajuste-scroll" id="stats">
+
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-6 col-md-3">
+                    <h2 class="display-5 fw-semibold">9+</h2>
+                    <p>tecnologias exploradas</p>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h2 class="display-5 fw-semibold">2</h2>
+                    <p>Anos de curso</p>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h2 class="display-5 fw-semibold">Alguns</h2>
+                    <p>projetos no IF</p>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h2 class="display-5 fw-semibold">5±</h2>
+                    <p>Vontade de aprendizado</p>
+                </div>
+            </div>
+        </div>
+
+
+
+    </section>
+
+    <!-- projects -->
+
+    <section class="py-5 ajuste-scroll" id="projetos">
+
+        <div class="container">
+            <div class="text-center">
+                <h2 class="display-5 fw-bold">Oh meu deus, oque eu fiz?</h2>
+                <p class="text-secondary lead">
+                    Alguns dos projetos que fiz ao longo do curso, alguns recentes, outros não.
+                </p>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 col-lg-4"> <!-- BREAKPOINT -->
+
+                    <div class="card">
+                        <img src="http://opengraph.githubassets.com/1/gabsFR/WEBDEV-2/tree/main/PORTFOLIO"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+
+                            <span class="badge rounded-pill text-bg mb-3"
+                                style="background-color: #A370F7;">Frontend</span>
+
+                            <h5 class="card-title fw-bold">Pokedex</h5>
+                            <p class="card-text text-secondary my-3">Site pra procurar pokemons com base no nome e ID
+                            </p>
+                            <div class="d-flex gap-3">
+                                <a href="https://github.com/gabsFR/WEBDEV-2/tree/main/JAVASCRIPT%206/pokedex"
+                                    class="btn flex-fill text-light" style="background-color: #A370F7;">Github</a>
+                            </div>
+
+
+                        </div>
+                    </div>
+
+
+
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="http://opengraph.githubassets.com/1/gabsFR/WEBDEV-2/tree/main/PORTFOLIO"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+
+                            <span class="badge rounded-pill text-bg mb-3"
+                                style="background-color: #A370F7;">Frontend</span>
+
+                            <h5 class="card-title fw-bold">John Abiotic Factor</h5>
+                            <p class="card-text text-secondary my-3">portfolio do john abiotic factor
+                            </p>
+                            <div class="d-flex gap-3">
+                                <a href="https://github.com/gabsFR/WEBDEV/tree/main/TRABALHO1"
+                                    class="btn flex-fill text-light" style="background-color: #A370F7;">Github</a>
+
+                            </div>
+
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card">
+                        <img src="http://opengraph.githubassets.com/1/gabsFR/WEBDEV-2/tree/main/PORTFOLIO"
+                            class="card-img-top" alt="...">
+                        <div class="card-body">
+
+                            <span class="badge rounded-pill text-bg mb-3"
+                                style="background-color: #A370F7;">Frontend</span>
+
+                            <h5 class="card-title fw-bold">Bloodborne Portugol</h5>
+                            <p class="card-text text-secondary my-3">Bloodborne refeito no portugol studio
+                            </p>
+                            <div class="d-flex gap-3">
+                                <a href="https://github.com/gabsFR/BLOODBORNE-portugol-edition"
+                                    class="btn flex-fill text-light" style="background-color: #A370F7;">Github</a>
+                            </div>
+
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+
+    </section>
+
+    <!-- BOUT ME -->
+
+    <section class="py-5 ajuste-scroll" id="sobremim">
+
+        <div class="container">
+            <div class="row align-items-center g">
+
+                <!-- img -->
+                <div class="col-lg-6"><img src="assets/mr rpg.png" alt=""></div>
+
+                <!-- texto -->
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold"><img src="assets/sobre mim.png" alt=""></h2>
+
+                    <p>Meu nome é Gabriel Fonseca Ramos, tenho 16 anos atualmente na criação deste Portfolio. <br>Eu
+                        estudo no IFPR de Foz do Iguaçu, no curso de TDS, e estou no meu 2nd ano dele.</p>
+
+                </div>
+
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Minhas sKillz -->
+
+    <section class="py-5 ajuste-scroll" id="habilidades">
+        <h2 class="display-5 fw-bold text-center" style="color: #D13035;"><img src="assets/habilidades.png" alt=""></h2>
+        <p class="display-7 text-center">Habilidades que adquiri durante minha vida real e academica</p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <table class="table table-dark table-striped">
+                    <thead>
+                        <tr>
+                            <th scope="col">Rank</th>
+                            <th scope="col">Design</th>
+                            <th scope="col">Backend</th>
+                            <th scope="col">Frontend</th>
+                            <th scope="col">O resto</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">1°</th>
+                            <th scope="row">Editar coisas no <br> Photoshop</th>
+                            <th scope="row">HTML</th>
+                            <th scope="row">CSS</th>
+                            <th scope="row">Respirar</th>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">2°</th>
+                            <th scope="row">Desenhar digitalmente</th>
+                            <th scope="row">Mysql</th>
+                            <th scope="row">Bootstrap</th>
+                            <th scope="row">Platinar jogos</th>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">3°</th>
+                            <th scope="row">Fazer slides no Canva</th>
+                            <th scope="row">Javascript</th>
+                            <th scope="row"> </th>
+                            <th scope="row">Fritar um ovo</th>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">4°</th>
+                            <th scope="row">Desenhar no papel</th>
+                            <th scope="row">Shell Script</th>
+                            <th scope="row"> </th>
+                            <th scope="row">Pular sem dobrar os joelhos</th>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">5°</th>
+                            <th scope="row">Design de personagem</th>
+                            <th scope="row">Scratch</th>
+                            <th scope="row"> </th>
+                            <th scope="row">Dar um mortal embaixo d'agua</th>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="col-md-8">
+
+                <P></P>
+                <div class="progress mt-2">
+                    <div class="progress-bar bg-dark" role="progressbar" style="width: 90%" aria-valuenow="90"
+                        aria-valuemin="0" aria-valuemax="100" style="background-color: #A370F7;">HTML: 90%</div>
+                </div>
+                <div class="progress mt-2">
+                    <div class="progress-bar bg-dark" role="progressbar" style="width: 85%" aria-valuenow="85"
+                        aria-valuemin="0" aria-valuemax="100">CSS: 85%</div>
+                </div>
+                <div class="progress mt-2">
+
+                    <div class="progress-bar bg-dark" role="progressbar" style="width: 70%" aria-valuenow="70"
+                        aria-valuemin="0" aria-valuemax="100">MySQL: 70%</div>
+                </div>
+                <div class="progress mt-2">
+                    <div class="progress-bar bg-dark" role="progressbar" style="width: 50%" aria-valuenow="50"
+                        aria-valuemin="0" aria-valuemax="100">Javascript: 50%</div>
+                </div>
+
+            </div>
+        </div>
+
+
+
+
+    </section>
+
+    <!-- Timeline -->
+    <section class="py-5 ajuste-scroll" id="timeline">
+        <h2 class="display-5 fw-bold text-center" style="color: #D13035;"><img src="assets/trajetoria.png" alt=""></h2>
+        <p class="display-7 text-center">Minha trajetoria pela vida</p>
+
+        <marquee behavior="scroll" direction="left">
+            <div class="d-flex gap-5">
+
+                <div class="card" style="width: 20rem;">
+                    <img src="assets/dgy1iyugz2zf1.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Nascimento</h5>
+                        <p class="card-text">
+                            Todo mundo nasce um dia, e eu <br> nasci no dia 8 de Maio de 2010.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card" style="width: 20rem;">
+                    <img src="assets/ab67616d0000b27318146732ca2dce0b181029ce.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Ingreis</h5>
+                        <p class="card-text">
+                            Fiz curso de inglês na Wizard,<br> pulei 4 anos e comecei<br> no Teens 8, hoje sou formado.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card" style="width: 20rem;">
+                    <img src="assets/images.png" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">CPM</h5>
+                        <p class="card-text">
+                            Foi onde realizei o ensino <br> fundamental 2, colégio extrema- <br>mente puxado, mas me
+                            apresentou <br> a pessoas incriveis.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card" style="width: 20rem;">
+                    <img src="assets/stay-in-warioland-mcsm.gif" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Decisão</h5>
+                        <p class="card-text">
+                            Dia 16/02/25, o dia que eu tive <br> que decidir entre ficar no CPM, <br>ou ir para o IFPR,
+                            eu escolhi <br> o IFPR e não me arrependo.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card" style="width: 20rem;">
+                    <img src="assets/images (4).jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">IFPR</h5>
+                        <p class="card-text">
+                            Onde atualmente estudo, faço codigos <br> e onde aprendi a fazer este <br> portfólio, tomara
+                            que o <br> terceirão seja menos estressante.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </marquee>
+
+
+
+
+    </section>
+
+    <!-- MEUS INTERESSES RAAAGHHH -->
+
+    <section class="py-5 ajuste-scroll" id="interesses">
+        <h2 class="text-center"> <img src="assets/cooltext521100332942952.gif" alt=""></h2>
+
+        <div id="carouselExampleControls" class="carousel slide mb-5" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="assets/tabletop-role-playing-ttrpg-trpg-3jpg.jpg" class="d-block img-carrosel" alt="...">
+                    <p class="display-7 text-center">RPG de mesa, seja assistindo ou jogando</p>
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/little plane.jpg" class="d-block img-carrosel" alt="...">
+                    <p class="display-7 text-center">Jogos, de todos os generos e tipos, menos futebol</p>
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/pixilart-drawing (3).png" class="d-block img-carrosel" alt="...">
+                    <p class="display-7 text-center">Desenhar, principalmente digitalmente pelo Photoshop (esse eu q fiz
+                        btw)</p>
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/himiko.jpg" class="d-block img-carrosel" alt="...">
+                    <p class="display-7 text-center">Ouvir musica enquanto faço qualquer coisa, tipo fazer esse
+                        portfolio</p>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span style="color: #A370F7; background-color: black; border-radius: 5px;">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span style="color: #A370F7; background-color: black; border-radius: 5px;">Proximo</span>
+            </button>
+        </div>
+    </section>
+
+
+    <!-- roda mão -->
+
+    <footer class="bg-dark text-white py-5">
+
+        <div class="container">
+            <marquee behavior="scroll" direction="left">
+                Feito com carinho durante a aula de desenvolvimento web e na minha casa S2
+            </marquee>
+        </div>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+
+</html>
